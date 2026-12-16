@@ -1,9 +1,13 @@
-"""One-liner joke entry: writes the single line to the output file."""
+"""One-liner joke entry (round 2): writes the single line to the output file.
+
+The joke: a self-checkout's stock warning gets reframed as a description
+of the speaker at parties, so the laugh lands on the final four words.
+"""
 
 import os
 
 # The joke itself, kept as one constant so the entry text is easy to audit.
-LINE = 'The recipe said "serves four," so I ate it in four sittings and called that portion control.'
+LINE = "The self-checkout keeps calling me an 'unexpected item in the bagging area,' and honestly, same at parties."
 
 OUTPUT_DIR = "/output"
 OUTPUT_NAME = "entry.txt"
